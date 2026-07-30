@@ -15,8 +15,8 @@ services:
     environment:
       PORT: "80"
     networks:
-      - x-web-net
+      - net-web
 
 networks:
-  x-web-net:
+  net-web:
     driver: bridge
